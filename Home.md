@@ -1,0 +1,1 @@
+ReactorLab can be run on your desktop by opening the file Reactor_Lab/Reactor_Lab.livecode with the open-source, Community Edition of LiveCode, version 8.0 or higher. Get LiveCode at [LiveCode.org](https://livecode.org/)
