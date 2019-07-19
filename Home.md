@@ -18,7 +18,7 @@ The Reactor Lab Directory will open.
 
 ![RL wiki image 04](https://github.com/RichardHerz/ReactorLab/blob/master/web_pages/graphics/wiki_04.png)
 
-Select a Division and a Lab, e.g., Dynamic Mixed Tank 
+In the Directory, select a Division and a Lab, e.g., Dynamic Mixed Tank 
 
 ![RL wiki image 05](https://github.com/RichardHerz/ReactorLab/blob/master/web_pages/graphics/wiki_05.png)
 
