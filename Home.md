@@ -10,7 +10,7 @@ Open the folder and then open the file Reactor_Lab.livecode
 
 ![RL wiki image 02](https://github.com/RichardHerz/ReactorLab/blob/master/web_pages/graphics/wiki_02.png)
 
-The in LiveCode Tools, select the left-hand "play" arrow cursor (the right-hand cursor is the development "edit" cursor). Then click the button "bootstep01" in the Reactor_Lab.livecode stack. 
+In LiveCode Tools, select the left-hand "play" arrow cursor (the right-hand cursor is the development "edit" cursor). Then click the button "bootstep01" in the Reactor_Lab.livecode stack. 
 
 ![RL wiki image 03](https://github.com/RichardHerz/ReactorLab/blob/master/web_pages/graphics/wiki_03.png)
 
