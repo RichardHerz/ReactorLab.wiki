@@ -22,3 +22,4 @@ In the Directory, select a Division and a Lab, e.g., Dynamic Mixed Tank
 
 ![RL wiki image 05](https://github.com/RichardHerz/ReactorLab/blob/master/web_pages/graphics/wiki_05.png)
 
+Please contact me if you wish to make a standalone app of the Lab. 
