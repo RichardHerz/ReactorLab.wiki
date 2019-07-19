@@ -4,9 +4,7 @@ First, get LiveCode at [LiveCode.org](https://livecode.org/) and install it on y
 
 Then, download a zipped file of this distribution 
 
-https://github.com/RichardHerz/ReactorLab/tree/master/web_pages/graphics 
-
-![RL wiki image 01](https://github.com/RichardHerz/ReactorLab/tree/master/web_pages/graphics/wiki_01.png) 
+![RL wiki image 01](https://github.com/RichardHerz/ReactorLab/blob/master/ReactorLab/wiki_01.png)   
 
 Open the folder and then open the file Reactor_Lab.livecode 
 
