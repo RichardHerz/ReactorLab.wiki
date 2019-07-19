@@ -1,10 +1,10 @@
 ReactorLab can be run on your desktop with the open-source, Community Edition of LiveCode, version 8.0 or higher.
 
-First, get LiveCode at [LiveCode.org](https://livecode.org/) and install it on your computer.
+First, get LiveCode 8.0 or higher at [LiveCode.org](https://livecode.org/) and install it on your computer.
 
 Then, download a zipped file of this distribution 
 
-![RL wiki image 01](https://github.com/RichardHerz/ReactorLab/blob/master/ReactorLab/wiki_01.png)   
+![RL wiki image 01](https://github.com/RichardHerz/ReactorLab/blob/master/web_pages/graphics/wiki_01.png)
 
 Open the folder and then open the file Reactor_Lab.livecode 
 
