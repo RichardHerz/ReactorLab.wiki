@@ -4,7 +4,7 @@ First, get LiveCode 8.0 or higher at [LiveCode.org](https://livecode.org/) and i
 
 Then, back here at GitHub, download a zipped file of this distribution
 
-![RL wiki image 01]https://richardherz.github.io/ReactorLab/index_graphics/wiki_01.png)
+![RL wiki image 01](https://richardherz.github.io/ReactorLab/index_graphics/wiki_01.png)
 
 Open the folder and then open the file Reactor_Lab.livecode
 
