@@ -10,7 +10,11 @@ Open the folder and then open the file Reactor_Lab.livecode
 
 ![RL wiki image 02](https://richardherz.github.io/ReactorLab/index_graphics/wiki_02.png)
 
-In LiveCode Tools, select the left-hand "play" arrow cursor (the right-hand cursor is the development "edit" cursor). Then click the button "bootstep01" in the Reactor_Lab.livecode stack.
+If you wish only to do experiments in Reactor Lab, select menu "Development" and select "Suspend Development Tools", then click the button "bootstep01".
+
+![RL wiki image 03](https://richardherz.github.io/ReactorLab/index_graphics/wiki_03B.png)
+
+If you wish to inspect the scripts, in LiveCode Tools, select the left-hand "play" arrow cursor (the right-hand cursor is the development "edit" cursor). Then click the button "bootstep01" in the Reactor_Lab.livecode stack.
 
 ![RL wiki image 03](https://richardherz.github.io/ReactorLab/index_graphics/wiki_03.png)
 
