@@ -1,4 +1,4 @@
-ReactorLab can be run on your desktop with the free open-source, Community Edition of LiveCode, version 8.0 or higher.
+ReactorLab can be run on your desktop with the free, open-source, Community Edition of LiveCode, version 8.0 or higher.
 
 First, get LiveCode at [LiveCode.org](https://livecode.org/) and install it on your computer.
 
