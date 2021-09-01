@@ -1,6 +1,7 @@
 ReactorLab can be run on your desktop with LiveCode, version 8.0 or higher.
 
 First, get LiveCode at [LiveCode.com](https://livecode.com/) and install it on your computer.
+ReactorLab can be run on your desktop with LiveCode, version 8.0 or higher.
 
 Then, back here at GitHub, download a zipped file of this distribution
 
